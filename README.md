@@ -16,21 +16,17 @@ The core workflow is menu-driven:
 
 ## Screenshots
 
-### Main Menu
-
-![Main Menu](./Screenshot%202026-05-03%20000110.png)
-
 ### Book and Member Management
 
-![Book Management](./Screenshot%202026-05-03%20000132.png)
+![Book Management](./screenshots/Screenshot%202026-05-03%20000110.png)
 
-![Member Management](./Screenshot%202026-05-03%20000157.png)
+![Member Management](./screenshots/Screenshot%202026-05-03%20000132.png)
 
 ### Borrow and Return Flow
 
-![Borrow Flow](./Screenshot%202026-05-03%20000215.png)
+![Borrow Flow](./screenshots/Screenshot%202026-05-03%20000157.png)
 
-![Return Flow](./Screenshot%202026-05-03%20000228.png)
+![Return Flow](./screenshots/Screenshot%202026-05-03%20001116.png)
 
 ## Features
 
@@ -134,7 +130,7 @@ These files are intended to store the current library state between runs.
 - Data is stored locally in CSV files, so it is not multi-user and does not require a database.
 - If the CSV files are empty, the program will still open normally and you can add records from the menu.
 
-## Known Limitations
+## Limitations
 
 - Single-session terminal tool with no graphical interface or multi-user support.
 - CSV files require proper header names to load correctly.
