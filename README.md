@@ -172,3 +172,7 @@ The application stores data locally in `data/books.csv` and `data/members.csv`.
 - Add book and member search filters.
 - Replace CSV storage with a database for multi-user support.
 - Add logging and more detailed error handling.
+
+## License
+
+This project does not currently include a license. Add a `LICENSE` file before accepting contributions or distributing the project publicly.
